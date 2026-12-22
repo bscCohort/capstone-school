@@ -1,0 +1,28 @@
+{
+ "title": "Practice: call a JSON API",
+ "url": "https://api.open-meteo.com/v1/forecast?latitude=19.31&longitude=84.79&current=temperature_2m",
+ "exercises": [
+  {
+   "type": "response",
+   "prompt": "Change latitude and longitude in the URL to Delhi (28.6 and 77.2), then press Send.",
+   "check": "r.status === 200 && r.json && Math.abs(r.json.latitude - 28.6) < 0.5 && Math.abs(r.json.longitude - 77.2) < 0.5",
+   "hint": "Edit the numbers after latitude= and longitude=, then press Send."
+  },
+  {
+   "type": "response",
+   "prompt": "Add wind_speed_10m to the current= list (separate with a comma) so the response includes it, then press Send.",
+   "check": "r.json && r.json.current && ('wind_speed_10m' in r.json.current)",
+   "hint": "current=temperature_2m,wind_speed_10m"
+  },
+  {
+   "type": "answer",
+   "prompt": "Load /todos/1 from the placeholder API. What is the userId?",
+   "url": "https://jsonplaceholder.typicode.com/todos/1",
+   "expect": [
+    "1"
+   ],
+   "placeholder": "A number",
+   "hint": "Look for userId in the Body."
+  }
+ ]
+}

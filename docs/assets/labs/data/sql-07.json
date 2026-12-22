@@ -1,0 +1,36 @@
+{
+ "title": "Practice: SQL on a small school database",
+ "query": "SELECT * FROM students;",
+ "rows": 4,
+ "schemaNote": "Tables: students(id, name, city, year), courses(id, title, credits), marks(student_id, course_id, score). All data is made up.",
+ "seed": "CREATE TABLE students (id int PRIMARY KEY, name text, city text, year int);\nCREATE TABLE courses (id int PRIMARY KEY, title text, credits int);\nCREATE TABLE marks (student_id int REFERENCES students(id), course_id int REFERENCES courses(id), score int);\nINSERT INTO students VALUES (1,'Asha','Berhampur',3),(2,'Ravi','Bhubaneswar',3),(3,'Meena','Berhampur',3),(4,'Kiran','Cuttack',3),(5,'Sneha','Berhampur',3),(6,'Arjun','Puri',3),(7,'Divya','Cuttack',3);\nINSERT INTO courses VALUES (1,'Databases',4),(2,'Web Development',3),(3,'Python',4),(4,'Networks',3);\nINSERT INTO marks VALUES (1,1,78),(1,2,85),(1,3,92),(2,1,64),(2,2,70),(2,4,58),(3,1,91),(3,3,88),(3,4,75),(4,1,55),(4,2,62),(5,2,80),(5,3,67),(5,4,72),(6,1,49),(6,3,73);",
+ "exercises": [
+  {
+   "prompt": "List the names of students who live in Berhampur.",
+   "starter": "SELECT ",
+   "solution": "SELECT name FROM students WHERE city = 'Berhampur'",
+   "hint": "SELECT name FROM students WHERE city = 'Berhampur';"
+  },
+  {
+   "prompt": "Show each student's name, the course title and the score (join all three tables).",
+   "starter": "SELECT s.name, c.title, m.score\nFROM marks m\n",
+   "solution": "SELECT s.name, c.title, m.score FROM marks m JOIN students s ON s.id = m.student_id JOIN courses c ON c.id = m.course_id",
+   "rows": 5,
+   "hint": "JOIN students s ON s.id = m.student_id, then JOIN courses c ON c.id = m.course_id."
+  },
+  {
+   "prompt": "For each course title, show the average score rounded to 1 decimal, named avg_score.",
+   "starter": "SELECT c.title, \n",
+   "solution": "SELECT c.title, ROUND(AVG(m.score), 1) AS avg_score FROM marks m JOIN courses c ON c.id = m.course_id GROUP BY c.title",
+   "rows": 5,
+   "hint": "Use GROUP BY c.title and ROUND(AVG(m.score), 1)."
+  },
+  {
+   "prompt": "Find the names of students who have no marks at all.",
+   "starter": "SELECT ",
+   "solution": "SELECT s.name FROM students s LEFT JOIN marks m ON m.student_id = s.id WHERE m.student_id IS NULL",
+   "rows": 4,
+   "hint": "LEFT JOIN marks, then WHERE m.student_id IS NULL."
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+# Names used in page text. The site name, URLs and repository name are in zensical.toml.
+name = "Capstone School"
+programme = "Software Engineering Programme"
+subtitle = "A final-year software engineering programme"

@@ -1,0 +1,26 @@
+{
+ "title": "Practice: the shell",
+ "linkout": "https://webvm.io",
+ "exercises": [
+  {
+   "prompt": "List all files in your home folder, including hidden ones.",
+   "check": "/^ls\\s+-\\w*a/.test(s.last.cmd) && s.last.out.indexOf('.secret') >= 0",
+   "hint": "ls -a"
+  },
+  {
+   "prompt": "Make a folder called projects and move into it.",
+   "check": "s.cwd === '/home/student/projects'",
+   "hint": "mkdir projects, then cd projects"
+  },
+  {
+   "prompt": "Count the lines in logs/app.log that contain ERROR. Use grep, a pipe and wc. Type cd ~ or cd /home/student first if you moved.",
+   "check": "s.last.cmd.indexOf('|') > 0 && /grep/.test(s.last.cmd) && /wc/.test(s.last.cmd) && s.last.out.trim() === '3'",
+   "hint": "grep ERROR logs/app.log | wc -l"
+  },
+  {
+   "prompt": "Save the word hello into a new file hello.txt in your home folder.",
+   "check": "s.read('/home/student/hello.txt') !== null && s.read('/home/student/hello.txt').trim() === 'hello'",
+   "hint": "echo hello > hello.txt"
+  }
+ ]
+}

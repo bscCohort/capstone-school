@@ -1,0 +1,440 @@
+# The one source for the 2027 calendar. `make schedule` turns this into the
+# generated files under includes/. For a new year, copy this file and edit it.
+
+[cohort]
+year = 2027
+start = 2027-01-04
+end = 2027-03-26
+start_time = "1:30 PM"
+end_time = "3:30 PM"
+hours = 2
+theme = "AI agent apps (programs that use an AI model to answer questions and take actions)"
+
+# Dates with no sessions (other than holidays and Sundays).
+skip = [{ from = 2027-02-08, to = 2027-02-12 }]
+
+# Classes run Monday to Saturday. These Saturdays of the month have no class (2 = second Saturday).
+closed_saturdays = [2]
+
+[sources]
+official = "https://revenue.odisha.gov.in/en/communication/declaration-holidays"
+official_title = "Odisha Revenue and Disaster Management Department, Declaration of Holidays, notification 44027 of 30 Oct 2026"
+news = "https://www.ndtvprofit.com/india/odisha-holiday-calendar-2027-government-releases-full-list-of-public-holidays-12259005"
+news_title = "NDTV Profit, Odisha Holiday Calendar 2027"
+
+[[holiday]]
+date = 2027-01-14
+name = "Makar Sankranti"
+status = "confirmed"
+
+[[holiday]]
+date = 2027-01-26
+name = "Republic Day"
+status = "confirmed"
+
+[[holiday]]
+date = 2027-02-11
+name = "Basanta Panchami (Saraswati Puja)"
+status = "confirmed"
+
+[[holiday]]
+date = 2027-03-06
+name = "Maha Shivaratri"
+status = "confirmed"
+
+[[holiday]]
+date = 2027-03-10
+name = "Id-ul-Fitre"
+status = "expected"
+note = "Depends on the moon. The final date is announced close to the day."
+
+[[holiday]]
+date = 2027-03-22
+name = "Dola Purnima"
+status = "confirmed"
+
+[[holiday]]
+date = 2027-03-23
+name = "Holi"
+status = "confirmed"
+
+[[holiday]]
+date = 2027-03-26
+name = "Good Friday"
+status = "confirmed"
+
+[[unit]]
+n = 1
+title = "Internet, stack history, careers"
+level = "0: Foundations"
+page = "unit-01.md"
+
+[[unit]]
+n = 2
+title = "Software teams, Python, Milestone 0"
+level = "0: Foundations"
+page = "unit-02.md"
+
+[[unit]]
+n = 3
+title = "LLM basics, chat app"
+level = "1: Build an agent"
+page = "unit-03.md"
+
+[[unit]]
+n = 4
+title = "Chat app finished, tools"
+level = "1: Build an agent"
+page = "unit-04.md"
+
+[[unit]]
+n = 5
+title = "Knowledge, reference demo, group kickoff"
+level = "1, then 2"
+page = "unit-05.md"
+
+[[unit]]
+n = 6
+title = "Build: data, tools, chat page"
+level = "2: Team project"
+page = "unit-06.md"
+
+[[unit]]
+n = 7
+title = "Design review, mid-term demo"
+level = "2: Team project"
+page = "unit-07.md"
+
+[[unit]]
+n = 8
+title = "pytest, Vitest, eval set, CI"
+level = "2: Team project"
+page = "unit-08.md"
+
+[[unit]]
+n = 9
+title = "Live staging link"
+level = "2: Team project"
+page = "unit-09.md"
+
+[[unit]]
+n = 10
+title = "Caps, logging, errors"
+level = "2: Team project"
+page = "unit-10.md"
+
+[[unit]]
+n = 11
+title = "Docs and feature freeze"
+level = "2: Team project"
+page = "unit-11.md"
+
+[[unit]]
+n = 12
+title = "Final demos"
+level = "2: Team project"
+page = "unit-12.md"
+
+# One entry per session, in order. Dates come from the calendar above.
+# phase: heading row in the index. link: relative to docs/cohorts/<year>/.
+[[session]]
+phase = "Core foundations"
+unit = 1
+topic = "How the web works; HTTP and TLS"
+link = "../../core/01-how-the-web-works.md"
+out = "Lab notes"
+
+[[session]]
+unit = 1
+topic = "APIs, REST and JSON; terminal and tools"
+link = "../../core/03-apis-rest-json.md"
+
+[[session]]
+unit = 1
+topic = "Frontend and backend timelines"
+link = "../../core/05-frontend-timeline.md"
+
+[[session]]
+unit = 1
+topic = "Database timeline; careers and domains"
+link = "../../core/07-database-timeline.md"
+out = "Neon account created"
+
+[[session]]
+unit = 1
+topic = "Companies, levels and pay; roadmaps and how to use them"
+link = "../../core/24-roadmaps-and-how-to-use-them.md"
+out = "One roadmap picked"
+
+[[session]]
+unit = 2
+topic = "Getting hired; SDLC and Agile"
+link = "../../core/11-getting-hired.md"
+
+[[session]]
+unit = 2
+topic = "Git and pull requests; CI/CD and DevOps"
+link = "../../core/13-git-and-pull-requests.md"
+
+[[session]]
+unit = 2
+topic = "Python for JavaScript people; setup checks"
+link = "../../core/15-python-for-js-people.md"
+out = "Ollama, Neon and Node work"
+
+[[session]]
+unit = 2
+topic = "Milestone 0, part 1: build your first API and page"
+link = "../../core/16-milestone-first-api.md"
+
+[[session]]
+unit = 2
+topic = "Milestone 0, part 2: reviews, Foundations check, 2 minute demos"
+link = "../../core/16-milestone-first-api.md"
+out = "**Milestone 0 merged; Foundations check**"
+
+[[session]]
+phase = "Project, Level 1: build an agent"
+unit = 3
+topic = "LLM basics: tokens, context and cost (Module 1, steps 1 to 3)"
+link = "level-1/llm-basics.md"
+
+[[session]]
+unit = 3
+topic = "LLM basics: chat loop and history (steps 4 to 6)"
+link = "level-1/llm-basics.md"
+out = "CLI chatbot, first PR"
+
+[[session]]
+unit = 3
+topic = "Chat app and agent: FastAPI backend and first agent (Module 2, steps 1 to 3)"
+link = "level-1/chat-and-agent.md"
+
+[[session]]
+unit = 3
+topic = "Chat app: streaming route (step 4)"
+link = "level-1/chat-and-agent.md"
+
+[[session]]
+unit = 3
+topic = "Chat app: React chat page, first half (step 5)"
+link = "level-1/chat-and-agent.md"
+
+[[session]]
+unit = 4
+topic = "Chat page second half; steps 6 and 7"
+link = "level-1/chat-and-agent.md"
+out = "Streaming chat app, Module 2 PR"
+
+[[session]]
+unit = 4
+topic = "Tools: a toy tool and weather (Module 3, steps 1 to 3)"
+link = "level-1/tools.md"
+
+[[session]]
+unit = 4
+topic = "Tools: mandi prices and the database (steps 4 and 5)"
+link = "level-1/tools.md"
+
+[[session]]
+unit = 4
+topic = "Tools: compare, put tools on the agent, tool trail (steps 6 to 8)"
+link = "level-1/tools.md"
+out = "Agent with 4 tools"
+
+[[session]]
+unit = 5
+topic = "Knowledge and notes: pgvector, embeddings, search tool (Module 4, steps 1 to 3)"
+link = "level-1/knowledge-and-safe-writes.md"
+
+[[session]]
+unit = 5
+topic = "Safe writes and the prompt injection lab (steps 4 and 5)"
+link = "level-1/knowledge-and-safe-writes.md"
+
+[[session]]
+unit = 5
+topic = "Reference demo, class by class; form groups"
+link = "reference-demo.md"
+out = "**Reference demo**"
+
+[[session]]
+phase = "Project, Level 2: team project"
+unit = 5
+topic = "Group kickoff: pick a domain and a user, request data keys"
+link = "level-2/index.md"
+
+[[session]]
+unit = 5
+topic = "Schema design, 5 user stories, 10 sample questions"
+link = "units/unit-05.md"
+
+[[session]]
+unit = 5
+topic = "Group repository; check your data sources, real rows"
+link = "units/unit-05.md"
+
+[[session]]
+unit = 5
+topic = "Proposal review and merge"
+link = "units/unit-05.md"
+out = "**One-page proposal**"
+
+[[session]]
+unit = 6
+topic = "Build: data ingest script and tables; first two tools"
+link = "units/unit-06.md"
+
+[[session]]
+unit = 6
+topic = "Build: third tool and the chat page for your agent"
+link = "units/unit-06.md"
+
+[[session]]
+unit = 6
+topic = "Merge open PRs; stand-ups; prepare for the design review"
+link = "units/unit-06.md"
+out = "Ingest, 3 tools, chat page, PRs merged"
+
+[[session]]
+unit = 7
+topic = "Agent design review, group by group"
+link = "units/unit-07.md"
+
+[[session]]
+unit = 7
+topic = "Demo skills and dry runs"
+link = "units/unit-07.md"
+
+[[session]]
+unit = 7
+topic = "Mid-term demos (8 minutes and questions)"
+link = "units/unit-07.md"
+out = "**Mid-term demo**"
+
+[[session]]
+unit = 8
+topic = "Testing: why tests, pytest for tools, fake agent and TestClient"
+link = "../../core/17-testing-basics.md"
+
+[[session]]
+unit = 8
+topic = "Testing: Vitest for the chat page"
+link = "testing.md"
+
+[[session]]
+unit = 8
+topic = "Eval set: format, runner, first score"
+link = "testing.md"
+
+[[session]]
+unit = 8
+topic = "GitHub Actions CI"
+link = "testing.md"
+out = "CI green on every PR"
+
+[[session]]
+unit = 9
+topic = "Deployment: environments, secrets, Neon staging database"
+link = "../../core/18-deployment-basics.md"
+
+[[session]]
+unit = 9
+topic = "Deployment: Render backend and health check"
+link = "deployment.md"
+
+[[session]]
+unit = 9
+topic = "Deployment: frontend on Cloudflare Pages, CORS"
+link = "deployment.md"
+
+[[session]]
+unit = 9
+topic = "Smoke test from a phone; tag v0.1-staging"
+link = "deployment.md"
+out = "**Live staging link**"
+
+[[session]]
+unit = 10
+topic = "Hardening: failure modes, rate limits, turn limits"
+link = "units/unit-10.md"
+
+[[session]]
+unit = 10
+topic = "Hardening: spending caps, logging, friendly errors"
+link = "units/unit-10.md"
+
+[[session]]
+unit = 10
+topic = "Re-run the eval and record the score"
+link = "units/unit-10.md"
+out = "Eval score recorded, caps in place"
+
+[[session]]
+unit = 11
+topic = "Polish: README, screenshots, architecture diagram"
+link = "units/unit-11.md"
+
+[[session]]
+unit = 11
+topic = "Group page pull request; bug bash"
+link = "units/unit-11.md"
+
+[[session]]
+unit = 11
+topic = "Feature freeze; final eval run; tag v1.0-rc"
+link = "units/unit-11.md"
+out = "**Feature freeze**"
+
+[[session]]
+unit = 12
+topic = "Final demos, first groups (15 minutes each)"
+link = "units/unit-12.md"
+
+[[session]]
+unit = 12
+topic = "Final demos, remaining groups; retrospective"
+link = "units/unit-12.md"
+out = "**Final demo and live link**"
+
+[[session]]
+phase = "Documentation"
+topic = "Final-semester report: structure, diagrams, test-case table"
+link = "../../core/19-project-documentation.md"
+
+[[session]]
+topic = "Report writing and printing workshop"
+link = "../../core/19-project-documentation.md"
+out = "Report draft"
+
+[[session]]
+phase = "Viva and final-semester project submission"
+topic = "Viva: explaining your project; 20 common questions"
+link = "../../core/20-viva-preparation.md"
+
+[[session]]
+topic = "Mock vivas; submission check of report, project and viva"
+link = "../../core/20-viva-preparation.md"
+out = "**Project ready to submit**"
+
+[[session]]
+phase = "University practical exam"
+topic = "Exam format, demo plan with a backup, checklist"
+link = "../../core/21-university-practical-exam.md"
+out = "Demo script"
+
+[[session]]
+phase = "Placement preparation"
+topic = "Rounds and plan; aptitude, logical and verbal practice"
+link = "../../core/22-placement-preparation.md"
+
+[[session]]
+topic = "Basic coding, resume, mock technical and HR interviews"
+link = "../../core/22-placement-preparation.md"
+out = "One-minute introduction"
+
+[[session]]
+phase = "Jobs and next steps"
+topic = "Reading an offer, choosing a path, 90-day learning plan"
+link = "../../core/23-jobs-and-next-steps.md"
+out = "Next-step plan"

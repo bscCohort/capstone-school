@@ -1,0 +1,61 @@
+/* Small tweaks only. Keep this file short. */
+.md-typeset table:not([class]) {
+  font-size: 0.72rem;
+}
+
+/* Syllabus page (screen and print) */
+.syllabus .info-grid { display: grid; grid-template-columns: 3fr 2fr; gap: 1rem; align-items: start; }
+.syllabus .this-year { border: 1px solid var(--md-primary-fg-color); border-radius: 6px; padding: 0.2rem 0.8rem; }
+.syllabus .this-year table { margin: 0.3rem 0; }
+.syllabus .roadmap { display: flex; gap: 0.5rem; padding: 0; margin: 0.6rem 0; }
+.syllabus .roadmap .step { flex: 1; border: 1px solid var(--md-primary-fg-color); border-radius: 6px; padding: 0.35rem 0.25rem; text-align: center; font-size: 0.7rem; line-height: 1.25; margin: 0; position: relative; }
+.syllabus .roadmap .step b { display: block; font-size: 0.9rem; color: var(--md-primary-fg-color); }
+.syllabus .roadmap .step:not(:last-child)::after { content: "\2192"; position: absolute; right: -0.5rem; top: 50%; transform: translateY(-50%); font-size: 0.7rem; background: var(--md-default-bg-color); }
+.syllabus .three-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.syllabus .three-col h3 { margin-top: 0.8rem; }
+.syllabus .index-table table { width: 100%; }
+.syllabus .index-table th:nth-child(1), .syllabus .index-table td:nth-child(1) { width: 2.2rem; }
+.syllabus .index-table tr:has(td:first-child:empty) td { background: var(--md-code-bg-color); }
+@media screen and (max-width: 700px) {
+  .syllabus .info-grid, .syllabus .three-col { grid-template-columns: 1fr; }
+  .syllabus .roadmap { flex-wrap: wrap; }
+  .syllabus .roadmap .step { flex: 1 1 40%; }
+}
+
+@media print {
+  @page { size: A4; margin: 15mm; background: #fff; }
+  :root, body { color-scheme: light; --md-default-bg-color: #fff; --md-default-fg-color: #000; }
+  html, body { background: #fff !important; color: #000 !important; }
+  .md-header, .md-tabs, .md-sidebar, .md-footer, .md-top, .md-source, .md-skip, .md-dialog, .md-search, .headerlink, .no-print { display: none !important; }
+  .md-main__inner, .md-content, .md-content__inner { margin: 0 !important; padding: 0 !important; max-width: none !important; }
+  .md-grid { max-width: none; margin: 0; }
+  .md-container, .md-main, .md-content { width: 100% !important; max-width: 100% !important; overflow: visible !important; }
+  .syllabus, .syllabus * { box-sizing: border-box; min-width: 0; max-width: 100%; }
+  .syllabus .md-typeset__table, .syllabus table { display: table !important; width: 100% !important; table-layout: auto; }
+  .syllabus td, .syllabus th { overflow-wrap: anywhere; }
+  .syllabus .info-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .syllabus .three-col { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .syllabus .roadmap .step:not(:last-child)::after { right: -0.45rem; }
+  .syllabus { font-size: 9.2pt; line-height: 1.35; }
+  .md-typeset h1 { font-size: 17pt; margin: 0 0 0.4rem; }
+  .syllabus h2 { font-size: 11.5pt; margin: 0.7rem 0 0.25rem; }
+  .syllabus h3 { font-size: 10pt; margin: 0.4rem 0 0.2rem; }
+  .syllabus p, .syllabus ul, .syllabus ol { margin: 0.25rem 0; }
+  .syllabus table { font-size: 8.8pt !important; }
+  .syllabus table th, .syllabus table td { padding: 0.15rem 0.4rem !important; }
+  .syllabus table th:first-child { width: 24%; }
+  .syllabus .page-break { break-before: page; }
+  .syllabus h2, .syllabus h3 { break-after: avoid; }
+  .syllabus tr, .syllabus .this-year, .syllabus .three-col > div, .syllabus .roadmap .step { break-inside: avoid; }
+  .syllabus .roadmap .step { font-size: 7.8pt; }
+  .syllabus .index-table table { font-size: 8.4pt !important; table-layout: fixed; }
+  .syllabus .index-table th, .syllabus .index-table td { padding: 0.2rem 0.3rem !important; line-height: 1.3; }
+  .syllabus .index-table th:nth-child(1) { width: 6%; }
+  .syllabus .index-table th:nth-child(2) { width: 9%; }
+  .syllabus .index-table th:nth-child(3) { width: 7%; }
+  .syllabus .index-table th:nth-child(4) { width: 7%; }
+  .syllabus .index-table th:nth-child(6) { width: 22%; }
+  .syllabus .index-table thead { display: table-header-group; }
+  .syllabus .index-table tr:has(td:first-child:empty) td { background: #eef0f6 !important; }
+  a { color: inherit; text-decoration: none; }
+}

@@ -1,0 +1,39 @@
+{
+ "title": "Practice: the same counter, vanilla JavaScript and React",
+ "note": "",
+ "panes": [
+  {
+   "title": "Vanilla JavaScript",
+   "rows": 10,
+   "code": "<button id=\"b\">Clicked 0 times</button>\n<script>\n  let n = 0;\n  const b = document.getElementById('b');\n  b.addEventListener('click', () => {\n    n = n + 1;\n    b.textContent = 'Clicked ' + n + ' times';\n  });\n</script>"
+  },
+  {
+   "title": "React (pinned 18.3.1 from esm.sh, no build step)",
+   "rows": 10,
+   "code": "<div id=\"root\"></div>\n<script type=\"module\">\n  import React from 'https://esm.sh/react@18.3.1';\n  import { createRoot } from 'https://esm.sh/react-dom@18.3.1/client?deps=react@18.3.1';\n  const h = React.createElement;\n  function Counter() {\n    const [n, setN] = React.useState(0);\n    return h('button', { onClick: () => setN(n + 1) }, 'Clicked ' + n + ' times');\n  }\n  createRoot(document.getElementById('root')).render(h(Counter));\n</script>"
+  }
+ ],
+ "exercises": [
+  {
+   "prompt": "Make the button change the heading to Hello when it is clicked.",
+   "starter": "<h1>Waiting</h1>\n<button>Say hello</button>\n<script>\n  // your code here\n</script>",
+   "test": "document.querySelector('button').click(); assert(document.querySelector('h1').textContent.trim() === 'Hello', 'the heading should say Hello after a click');",
+   "rows": 6,
+   "hint": "Use addEventListener('click', ...) and set h1.textContent."
+  },
+  {
+   "prompt": "Give the element with class card a red background.",
+   "starter": "<style>\n  .card { padding: 8px; }\n</style>\n<div class=\"card\">Card</div>",
+   "test": "assert(getComputedStyle(document.querySelector('.card')).backgroundColor === 'rgb(255, 0, 0)', 'background should be red');",
+   "rows": 5,
+   "hint": "background: red;"
+  },
+  {
+   "prompt": "Use JavaScript to add one more li so the list has exactly 3 items.",
+   "starter": "<ul id=\"list\"><li>One</li><li>Two</li></ul>\n<script>\n  // your code here\n</script>",
+   "test": "assert(document.querySelectorAll('#list li').length === 3, 'the list should have 3 items');",
+   "rows": 5,
+   "hint": "createElement('li'), set textContent, then list.appendChild(li)."
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+# Only needed to build or preview the course site.
+zensical==0.1.7

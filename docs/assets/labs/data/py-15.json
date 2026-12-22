@@ -1,0 +1,26 @@
+{
+ "title": "Practice: Python basics",
+ "code": "def greet(name):\n    return f\"Hello, {name}\"\n\nprint(greet(\"Asha\"))\nfor i in range(3):\n    print(i * 2)\n",
+ "rows": 7,
+ "exercises": [
+  {
+   "prompt": "Write a function double(n) that returns n times 2.",
+   "starter": "def double(n):\n    pass\n",
+   "tests": "assert double(4) == 8, 'double(4) should be 8'\nassert double(-1) == -2, 'double(-1) should be -2'",
+   "hint": "Use return n * 2."
+  },
+  {
+   "prompt": "Write evens(items) that returns only the even numbers, using a list comprehension.",
+   "starter": "def evens(items):\n    pass\n",
+   "tests": "assert evens([1,2,3,4]) == [2,4], 'evens([1,2,3,4]) should be [2, 4]'\nassert evens([]) == []",
+   "hint": "[x for x in items if x % 2 == 0]"
+  },
+  {
+   "prompt": "Write count_words(text) that returns a dict of how many times each lowercase word appears.",
+   "starter": "def count_words(text):\n    pass\n",
+   "tests": "assert count_words('a b a') == {'a': 2, 'b': 1}, \"count_words('a b a') should be {'a': 2, 'b': 1}\"",
+   "rows": 5,
+   "hint": "Loop over text.lower().split() and use d[w] = d.get(w, 0) + 1."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "Practice: Git branches",
+ "levels": [
+  {
+   "id": "intro1",
+   "name": "Introduction to Git Commits"
+  },
+  {
+   "id": "intro2",
+   "name": "Branching in Git"
+  },
+  {
+   "id": "intro3",
+   "name": "Merging in Git"
+  }
+ ]
+}

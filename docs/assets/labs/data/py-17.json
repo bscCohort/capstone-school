@@ -1,0 +1,26 @@
+{
+ "title": "Practice: tests with assert",
+ "code": "def add(a, b):\n    return a + b\n\n# a test is just code that checks the result\nassert add(2, 3) == 5\nprint(\"test passed\")\n",
+ "rows": 7,
+ "exercises": [
+  {
+   "prompt": "The function is_adult has a bug: 18-year-olds are adults. Fix it.",
+   "starter": "def is_adult(age):\n    return age > 18\n",
+   "tests": "assert is_adult(18) is True, 'is_adult(18) should be True'\nassert is_adult(17) is False, 'is_adult(17) should be False'",
+   "hint": "Use >= instead of >."
+  },
+  {
+   "prompt": "Write average(nums). It returns 0 for an empty list.",
+   "starter": "def average(nums):\n    pass\n",
+   "tests": "assert average([2, 4]) == 3, 'average([2, 4]) should be 3'\nassert average([]) == 0, 'average([]) should be 0'",
+   "hint": "Check if not nums first, then return sum(nums) / len(nums)."
+  },
+  {
+   "prompt": "Write clamp(x, low, high): return low if x is below low, high if x is above high, otherwise x. Test the edges: they are where bugs hide.",
+   "starter": "def clamp(x, low, high):\n    pass\n",
+   "tests": "assert clamp(5, 0, 10) == 5, 'inside the range'\nassert clamp(-1, 0, 10) == 0, 'below the range'\nassert clamp(11, 0, 10) == 10, 'above the range'\nassert clamp(0, 0, 10) == 0 and clamp(10, 0, 10) == 10, 'edges stay as they are'",
+   "rows": 4,
+   "hint": "if x < low: return low. if x > high: return high. return x."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "title": "Practice: read a real HTTP response",
+ "url": "https://jsonplaceholder.typicode.com/todos/1",
+ "exercises": [
+  {
+   "type": "answer",
+   "prompt": "Press Load URL, then change the last part to 99999 and send. What status code do you get?",
+   "url": "https://jsonplaceholder.typicode.com/todos/99999",
+   "expect": [
+    "404"
+   ],
+   "placeholder": "A 3 digit number",
+   "hint": "Look at the Status line. A missing thing is 404."
+  },
+  {
+   "type": "response",
+   "prompt": "Send a request that returns status 200 and a JSON body.",
+   "url": "https://jsonplaceholder.typicode.com/todos/1",
+   "check": "r.status === 200 && r.json !== null",
+   "hint": "Press Load URL for /todos/1 and read the Status line."
+  },
+  {
+   "type": "answer",
+   "prompt": "What is the media type in the Content-Type header of /todos/1? (the part before the semicolon)",
+   "url": "https://jsonplaceholder.typicode.com/todos/1",
+   "expect": [
+    "application/json"
+   ],
+   "placeholder": "type/subtype",
+   "hint": "Find the line that starts with content-type in Headers."
+  }
+ ]
+}

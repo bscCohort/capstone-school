@@ -1,0 +1,188 @@
+[project]
+site_name = "Capstone School"
+site_description = "From BSc final semester to your first job: core foundations, a yearly project, report, viva, exam, placement and jobs."
+site_author = "Asutosh Panda"
+# Needed for instant navigation and search.
+site_url = "https://bsccohort.github.io/capstone-school/"
+copyright = "Capstone School, BSc cohort course"
+docs_dir = "docs"
+site_dir = "site"
+extra_css = ["stylesheets/extra.css", "assets/labs/labs.css"]
+extra_javascript = [
+  "assets/labs/labs-common.js",
+  "assets/labs/py-cell.js",
+  "assets/labs/sql-cell.js",
+  "assets/labs/web-cell.js",
+  "assets/labs/http-cell.js",
+  "assets/labs/terminal-cell.js",
+  "assets/labs/git-cell.js",
+]
+repo_url = "https://github.com/bscCohort/capstone-school"
+repo_name = "bscCohort/capstone-school"
+edit_uri = "edit/main/docs/"
+
+nav = [
+  { "Home" = "index.md" },
+  { "Syllabus (print)" = "syllabus.md" },
+  { "Core" = [
+    "core/index.md",
+    { "A. Internet" = [
+      { "01 How the web works" = "core/01-how-the-web-works.md" },
+      { "02 HTTP and TLS" = "core/02-http-and-tls.md" },
+      { "03 APIs, REST, JSON" = "core/03-apis-rest-json.md" },
+      { "04 Terminal and tools" = "core/04-terminal-and-tools.md" },
+    ] },
+    { "B. How the stack evolved" = [
+      { "05 Frontend" = "core/05-frontend-timeline.md" },
+      { "06 Backend" = "core/06-backend-timeline.md" },
+      { "07 Databases" = "core/07-database-timeline.md" },
+    ] },
+    { "C. Careers" = [
+      { "08 Domains" = "core/08-careers-domains.md" },
+      { "09 Companies and levels" = "core/09-companies-and-levels.md" },
+      { "10 Pay in India" = "core/10-pay-in-india.md" },
+      { "11 Getting hired" = "core/11-getting-hired.md" },
+      { "24 Roadmaps and how to use them" = "core/24-roadmaps-and-how-to-use-them.md" },
+    ] },
+    { "D. How software is built" = [
+      { "12 SDLC and Agile" = "core/12-sdlc-and-agile.md" },
+      { "13 Git and pull requests" = "core/13-git-and-pull-requests.md" },
+      { "14 CI/CD and DevOps" = "core/14-ci-cd-and-devops.md" },
+    ] },
+    { "E. Bridge to your project" = [
+      { "15 Python for JS people" = "core/15-python-for-js-people.md" },
+      { "16 Milestone: first API" = "core/16-milestone-first-api.md" },
+    ] },
+    { "F. Engineering basics" = [
+      { "17 Testing basics" = "core/17-testing-basics.md" },
+      { "18 Deployment basics" = "core/18-deployment-basics.md" },
+    ] },
+  ] },
+  { "2027 project" = [
+    "cohorts/2027/index.md",
+    { "Setup" = "cohorts/2027/setup.md" },
+    { "Schedule" = "cohorts/2027/schedule.md" },
+    { "How it runs and grading" = "cohorts/2027/how-it-runs.md" },
+    { "Level 1: Build an agent" = [
+      "cohorts/2027/level-1/index.md",
+      { "Module 1: LLM basics" = "cohorts/2027/level-1/llm-basics.md" },
+      { "Module 2: Chat app and first agent" = "cohorts/2027/level-1/chat-and-agent.md" },
+      { "Module 3: Tools" = "cohorts/2027/level-1/tools.md" },
+      { "Module 4: Knowledge and safe writes" = "cohorts/2027/level-1/knowledge-and-safe-writes.md" },
+      { "Reference demo: Kisan helper" = "cohorts/2027/reference-demo.md" },
+      { "Models and costs" = "cohorts/2027/models-and-costs.md" },
+    ] },
+    { "Level 2: Team project" = [
+      "cohorts/2027/level-2/index.md",
+      { "Testing guide" = "cohorts/2027/testing.md" },
+      { "Deployment guide" = "cohorts/2027/deployment.md" },
+    ] },
+    { "Units" = [
+      "cohorts/2027/units/index.md",
+      { "Unit 1: Internet and careers" = "cohorts/2027/units/unit-01.md" },
+      { "Unit 2: Software teams, Milestone 0" = "cohorts/2027/units/unit-02.md" },
+      { "Unit 3: LLM basics, chat app" = "cohorts/2027/units/unit-03.md" },
+      { "Unit 4: Chat app finished, tools" = "cohorts/2027/units/unit-04.md" },
+      { "Unit 5: Reference demo, group kickoff" = "cohorts/2027/units/unit-05.md" },
+      { "Unit 6: First version" = "cohorts/2027/units/unit-06.md" },
+      { "Unit 7: Design review, mid-term" = "cohorts/2027/units/unit-07.md" },
+      { "Unit 8: Testing" = "cohorts/2027/units/unit-08.md" },
+      { "Unit 9: Deployment" = "cohorts/2027/units/unit-09.md" },
+      { "Unit 10: Hardening" = "cohorts/2027/units/unit-10.md" },
+      { "Unit 11: Polish" = "cohorts/2027/units/unit-11.md" },
+      { "Unit 12: Final demos" = "cohorts/2027/units/unit-12.md" },
+    ] },
+    { "Domains" = [
+      "cohorts/2027/domains/index.md",
+      { "Fraud and scam detection" = "cohorts/2027/domains/fraud.md" },
+      { "Health and pharma" = "cohorts/2027/domains/health.md" },
+      { "Agriculture" = "cohorts/2027/domains/agriculture.md" },
+      { "Personal finance" = "cohorts/2027/domains/finance.md" },
+      { "Education" = "cohorts/2027/domains/education.md" },
+      { "Legal and government" = "cohorts/2027/domains/legal.md" },
+      { "E-commerce" = "cohorts/2027/domains/ecommerce.md" },
+      { "Climate and air" = "cohorts/2027/domains/climate.md" },
+      { "Transport" = "cohorts/2027/domains/transport.md" },
+      { "News and claims" = "cohorts/2027/domains/news.md" },
+    ] },
+    { "Resources" = "cohorts/2027/resources.md" },
+  ] },
+  { "Documentation" = "core/19-project-documentation.md" },
+  { "Viva" = "core/20-viva-preparation.md" },
+  { "Practical exam" = "core/21-university-practical-exam.md" },
+  { "Placement" = "core/22-placement-preparation.md" },
+  { "Jobs" = "core/23-jobs-and-next-steps.md" },
+  { "Guide" = "guide.md" },
+  { "Past cohorts" = [
+    "cohorts/index.md",
+    { "2026" = "cohorts/2026/index.md" },
+    { "2025" = "cohorts/2025/index.md" },
+    { "2024" = "cohorts/2024/index.md" },
+    { "2023" = "cohorts/2023/index.md" },
+  ] },
+]
+
+[project.theme]
+language = "en"
+features = [
+  "content.action.edit",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.footnote.tooltips",
+  "content.tabs.link",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.tabs",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "indigo"
+accent = "indigo"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "indigo"
+accent = "indigo"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to light mode"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+tables = {}
+toc.permalink = true
+pymdownx.betterem = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.mark = {}
+pymdownx.snippets.base_path = ["."]
+pymdownx.snippets.check_paths = true
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true
+pymdownx.tabbed.combine_header_slug = true
+pymdownx.tasklist.custom_checkbox = true
